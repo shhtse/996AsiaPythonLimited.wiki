@@ -1,4 +1,4 @@
-§access to google drive:
+§Access:
 
 Google account:
 
@@ -8,13 +8,16 @@ Password:
 
 Gitpython1234567
 
-§google meet:
+Google meet:
+
 https://meet.google.com/ybh-pinf-oao
+
 
 §Rules:
 1. No nonsense or chit chat in github.
 2. Use English only in github.
 3. If materials out of "Python for everybody" is used, please upload them into google drive.
+
 
 §Workflow:
 
@@ -32,6 +35,7 @@ Vote for the best programme on or before 2359 HK time.
 
 Finish the next stage on top of that selected programme on your own on or before next meeting.
 
+
 §Deadline
 
 10 Mrach 1st meeting
@@ -44,7 +48,8 @@ Finish the next stage on top of that selected programme on your own on or before
 
 28 April: Sound effect, background music, animation, user interface
 
-Lectures:
+
+§Lectures:
 
 1.Year 2 level Statistics lecture by secretary
 
@@ -55,6 +60,7 @@ Learning obective: For the next project, trading program
 2.Big data by prof. Chum
 
 TBA
+
 
 §Future projects:
 

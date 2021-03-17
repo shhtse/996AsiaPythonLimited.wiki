@@ -32,25 +32,36 @@ Vote for the best programme on or before 2359 HK time.
 
 Finish the next stage on top of that selected programme on your own on or before next meeting.
 
-
 §Deadline
-10 Mrach 1st meeting
-17 March 2nd meeting
-31 March: Basic Blackjack, no chips, single player
-14 April: Chips, mutil-player
-28 April: Sound effect, blackground music,animation, user interface
 
-Lecutres:
+10 Mrach 1st meeting
+
+17 March 2nd meeting
+
+31 March: Basic Blackjack, no chips, single player
+
+14 April: Chips, multi-player
+
+28 April: Sound effect, background music, animation, user interface
+
+Lectures:
+
 1.Year 2 level Statistics lecture by secretary
+
 Every Wed 7-8pm HK time , 31March- 2June ( Not mandatory)
-Purpose: For the next project, trading program
+
+Learning obective: For the next project, trading program
 
 2.Big data by prof. Chum
+
 TBA
 
 §Future projects:
+
 1.Trading Program
-https://www.datacamp.com/community/tutorials/finance-python-tradin g
+
+https://www.datacamp.com/community/tutorials/finance-python-trading
 
 2.Machine Learning:
+
 Best strategy for blackjack

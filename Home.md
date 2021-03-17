@@ -18,15 +18,15 @@ https://meet.google.com/ybh-pinf-oao
 
 §Workflow:
 
--Meeting time:
+Meeting time:
 
 Discuss how to improve one's programme
 
--2 days after meeting
+2 days after meeting
 
 Fixed your programme according to meeting discussion, upload it into github on or before 2359 HK time.
 
--4 days after meeting
+4 days after meeting
 
 Vote for the best programme on or before 2359 HK time.
 

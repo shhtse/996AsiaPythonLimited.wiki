@@ -1,4 +1,4 @@
-§Access:
+## Access
 
 Google account:
 
@@ -13,15 +13,15 @@ Google meet:
 https://meet.google.com/ybh-pinf-oao
 
 
-§Rules:
+## Rules
 1. No nonsense or chit chat in github.
 2. Use English only in github.
 3. If materials out of "Python for everybody" is used, please upload them into google drive.
 
 
-§Workflow:
+## Workflow
 
-Meeting time:
+Meeting time
 
 Discuss how to improve one's programme
 
@@ -36,7 +36,7 @@ Vote for the best programme on or before 2359 HK time.
 Finish the next stage on top of that selected programme on your own on or before next meeting.
 
 
-§Deadline
+## Deadline
 
 10 Mrach 1st meeting
 
@@ -49,7 +49,7 @@ Finish the next stage on top of that selected programme on your own on or before
 28 April: Sound effect, background music, animation, user interface
 
 
-§Lectures:
+## Lectures
 
 1.Year 2 level Statistics lecture by secretary
 
@@ -62,7 +62,7 @@ Learning obective: For the next project, trading program
 TBA
 
 
-§Future projects:
+## Future projects
 
 1.Trading Program
 

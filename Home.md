@@ -55,6 +55,8 @@ Finish the next stage on top of that selected programme on your own on or before
 
 Every Wed 7-8pm HK time , 31March- 2June ( Not mandatory)
 
+Prerequisite: DSE corse math or equivalent
+
 Learning objective: For the next project, trading program
 
 2.Big data by prof. Chum

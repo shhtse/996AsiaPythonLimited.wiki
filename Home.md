@@ -57,6 +57,12 @@ Every Wed 7-8pm HK time , 31March- 2June ( Not mandatory)
 
 Prerequisite: DSE corse math or equivalent
 
+Syllabus:
+
+https://www.youtube.com/watch?v=zSwM5uVeylU&t=6s
+
+https://medium.com/s/story/essential-math-for-data-science-why-and-how-e88271367fbd
+
 Learning objective: For the next project, trading program
 
 2.Big data by prof. Chum

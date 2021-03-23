@@ -51,7 +51,7 @@ Finish the next stage on top of that selected programme on your own on or before
 
 ## Lectures
 
-1.Year 2 level Statistics lecture by secretary
+1.Math for data science by secretary
 
 Every Wed 7-8pm HK time , 31March- 2June ( Not mandatory)
 

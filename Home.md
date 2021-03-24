@@ -65,10 +65,13 @@ https://medium.com/s/story/essential-math-for-data-science-why-and-how-e88271367
 
 Learning objective: For the next project, trading program
 
-2.Big data by prof. Chum
+2.Big data by using SQL by prof. Chum
 
-TBA
+Time: To be announced on telegram before the lesson.
 
+3.Web Scraping with Python by Chum
+
+Time: To be announced on telegram before the lesson.
 
 ## Future projects
 

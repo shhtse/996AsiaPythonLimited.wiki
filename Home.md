@@ -77,7 +77,7 @@ Syllabus:
 
 26May: Statistical Inference
 
-2June:Regression Analysis
+2June: Regression Analysis
 
 https://www.youtube.com/watch?v=zSwM5uVeylU&t=6s
 

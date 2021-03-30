@@ -51,7 +51,7 @@ Finish the next stage on top of that selected programme on your own on or before
 
 ## Lectures
 
-1.Math for data science by secretary
+# 1.Math for data science by secretary
 
 Every Wed 7-8pm HK time , 31March- 2June ( Not mandatory)
 
@@ -59,17 +59,37 @@ Prerequisite: DSE corse math or equivalent
 
 Syllabus:
 
+31March: Calculus
+
+7April: Multivariable calculus
+
+14April: Differential equations
+
+21April: Linear Algebra
+
+28April: Abstract Algebra
+
+5May: Matrix Computation
+
+12May: Applied Statistics
+
+19May: Probability
+
+26May: Statistical Inference
+
+2June:Regression Analysis
+
 https://www.youtube.com/watch?v=zSwM5uVeylU&t=6s
 
 https://medium.com/s/story/essential-math-for-data-science-why-and-how-e88271367fbd
 
 Learning objective: For the next project, trading program
 
-2.Big data by using SQL by prof. Chum
+# 2.Big data by using SQL by prof. Chum
 
 Time: To be announced on telegram before the lesson.
 
-3.Web Scraping with Python by Chum
+# 3.Web Scraping with Python by Chum
 
 Time: To be announced on telegram before the lesson.
 

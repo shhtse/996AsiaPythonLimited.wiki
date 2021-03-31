@@ -59,15 +59,15 @@ Prerequisite: DSE corse math or equivalent
 
 Syllabus:
 
-31March: Calculus
+31March: Calculus I
 
-7April: Multivariable calculus
+7April: Calculus II
 
-14April: Differential equations
+14April: Multivariable calculus
 
-21April: Linear Algebra
+21April: Differential equations
 
-28April: Abstract Algebra
+28April: Linear Algebra
 
 5May: Matrix Computation
 

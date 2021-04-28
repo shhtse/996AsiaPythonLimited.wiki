@@ -2,9 +2,15 @@
 
 1.Web scraping
 
+Duration: 2months
+
 2.Data management
 
+Duration: 2months
+
 3.Data analysis
+
+Duration: 2months
 
 ## Stage 1: Web scraping
 

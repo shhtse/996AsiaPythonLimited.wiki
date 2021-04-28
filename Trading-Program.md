@@ -1,14 +1,14 @@
-## Stage1: Web scraping 
+# Stage1: Web scraping 
                                          
 Duration: 2months
 
-# Step1. Extract web data   
+## Step1. Extract web data   
                     
 a) HTTP
 
 b) Requests library
 
-# Step2. Sort out Web data                         
+## Step2. Sort out Web data                         
 
 a) HTML                                                           
 
@@ -20,7 +20,7 @@ Suggested learning resource:
 
 https://wtf.tw/ref/duckett.pdf
 
-# Step3. Export to different format                    
+## Step3. Export to different format                    
 
 a) Data Frame
 

@@ -2,7 +2,7 @@
 
 1.Web scraping
 
-2.Data Web scraping
+2.Data management
 
 3.Data analysis
 

@@ -66,7 +66,7 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4: Build up the trading program
 
-Duration: 1 month
+Duration: 2 month
 
 Algorithmic Trading Using Python - Full Course
 

@@ -1,4 +1,3 @@
- (Free rider PASS)
 ## 3 Stages
 
 1.Web scraping

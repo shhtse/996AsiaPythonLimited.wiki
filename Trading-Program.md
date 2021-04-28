@@ -2,7 +2,7 @@
 
 Extract stock data from https://www.tradingview.com
                                          
-Duration: 2months
+Duration: 2 months
 
 ## Step1. Extract web data   
 
@@ -40,7 +40,7 @@ https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Anal
 
 # Stage2: Data management                                
 
-Duration: 2months
+Duration: 2 months
 
 Intro to SQL Querying and managing data | Khan Academy
 
@@ -50,7 +50,7 @@ R Programming Tutorial - Learn the Basics of Statistical Computing
 
 https://www.youtube.com/watch?v=_V8eKsto3Ug
  
-# Stage3.Data analysis
+# Stage3: Data analysis
 
 Duration: 2 months
 
@@ -58,7 +58,7 @@ Data Analysis with Python Course - Numpy, Pandas, Data Visualization
 
 https://www.youtube.com/watch?v=GPVsHOlRBBI
 
-# Stage4.Build up the trading program
+# Stage4: Build up the trading program
 
 Duration: 2 months
 

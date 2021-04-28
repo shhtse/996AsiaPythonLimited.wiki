@@ -24,7 +24,7 @@ Data Frame, Pandas
 
 https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Analysis-2nd-Edition.pdf
 
-## Stage2.Data Web scraping
+## Stage2.Data Management
 
 Intro to SQL: Querying and managing data | Khan Academy
 

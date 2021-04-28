@@ -6,13 +6,17 @@ Duration: 2 months
 
 ## Step1. Extract web data   
 
+Duration: 2 weeks
+
 You will need to learn:
          
 a) HTTP
 
 b) Requests library
 
-## Step2. Sort out Web data                         
+## Step2. Sort out Web data  
+
+Duration: 2 weeks                       
 
 You will need to learn:
 
@@ -26,7 +30,9 @@ Suggested learning resource:
 
 https://wtf.tw/ref/duckett.pdf
 
-## Step3. Export to different format                    
+## Step3. Export to different format    
+
+Duration: 2 weeks                
 
 You will need to learn:
 
@@ -40,7 +46,7 @@ https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Anal
 
 # Stage2: Data management                                
 
-Duration: 2 months
+Duration: 1 month
 
 Intro to SQL Querying and managing data | Khan Academy
 
@@ -52,7 +58,7 @@ https://www.youtube.com/watch?v=_V8eKsto3Ug
  
 # Stage3: Data analysis
 
-Duration: 2 months
+Duration: 1 month
 
 Data Analysis with Python Course - Numpy, Pandas, Data Visualization
 
@@ -60,7 +66,7 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4: Build up the trading program
 
-Duration: 2 months
+Duration: 1 month
 
 Algorithmic Trading Using Python - Full Course
 

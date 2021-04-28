@@ -24,6 +24,13 @@ Data Frame, Pandas
 
 https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Analysis-2nd-Edition.pdf
 
+##Stage2.Data Web scraping
+
+Intro to SQL: Querying and managing data | Khan Academy
+
+https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
 
 
+R Programming Tutorial - Learn the Basics of Statistical Computing
 
+https://www.youtube.com/watch?v=_V8eKsto3Ug

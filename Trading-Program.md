@@ -4,7 +4,7 @@ Extract stock data from https://www.tradingview.com
                                          
 Duration: 2months
 
-##Step1. Extract web data   
+## Step1. Extract web data   
 
 You will need to learn:
          
@@ -34,47 +34,34 @@ a) Data Frame
 
 b) Pandas
 
+Suggested learning resource:
+
 https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Analysis-2nd-Edition.pdf
 
-# Stage2.Data management                                
+# Stage2: Data management                                
 
 Duration: 2months
 
-a) Intro to SQL: 
-Name:
-Querying and managing data | Khan Academy
-Webpage:
+Intro to SQL Querying and managing data | Khan Academy
+
 https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
 
-b)
-Name:
 R Programming Tutorial - Learn the Basics of Statistical Computing
-Webpage:
+
 https://www.youtube.com/watch?v=_V8eKsto3Ug
  
 # Stage3.Data analysis
 
-Duration: 2months
+Duration: 2 months
+
+Data Analysis with Python Course - Numpy, Pandas, Data Visualization
+
+https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4.Build up the trading program
 
+Duration: 2 months
 
-******************************************************************************************
-## Stage 2: Data Management
-a) Intro to SQL: 
-Name:
-Querying and managing data | Khan Academy
-Webpage:
-https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
+Algorithmic Trading Using Python - Full Course
 
-b)
-Name:
-R Programming Tutorial - Learn the Basics of Statistical Computing
-Webpage:
-https://www.youtube.com/watch?v=_V8eKsto3Ug
-******************************************************************************************
-## Stage 3.Data analysis
-Name:
-Data Analysis with Python Course - Numpy, Pandas, Data Visualization
-Webpage:
-https://www.youtube.com/watch?v=GPVsHOlRBBI
+https://www.youtube.com/watch?v=xfzGZB4HhEE

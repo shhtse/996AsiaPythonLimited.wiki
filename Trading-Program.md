@@ -1,12 +1,16 @@
 # Stage1: Web scraping
 
-Extract stock data from https://www.tradingview.com
+Extract real time stock data of all UK stock from https://www.tradingview.com
                                          
 Duration: 2 months
+
+Deadline: 7 July 
 
 ## Step1. Extract web data   
 
 Duration: 2 weeks
+
+Deadline: 9 June
 
 You will need to learn:
          
@@ -16,7 +20,9 @@ b) Requests library
 
 ## Step2. Sort out Web data  
 
-Duration: 2 weeks                       
+Duration: 2 weeks
+
+Deadline: 23 June                       
 
 You will need to learn:
 
@@ -24,15 +30,19 @@ a) HTML
 
 b) CSS
 
-c) Beautiful Soup Module
+c) Selenium
 
 Suggested learning resource:
+
+https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
 
 https://wtf.tw/ref/duckett.pdf
 
 ## Step3. Export to different format    
 
-Duration: 2 weeks                
+Duration: 2 weeks
+
+Deadline: 7 July          
 
 You will need to learn:
 
@@ -48,6 +58,8 @@ https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Anal
 
 Duration: 1 month
 
+Deadline: 4 August
+
 Intro to SQL Querying and managing data | Khan Academy
 
 https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
@@ -58,7 +70,11 @@ https://www.youtube.com/watch?v=_V8eKsto3Ug
  
 # Stage3: Data analysis
 
+Write a trading strategy base on momentum trading
+
 Duration: 1 month
+
+Deadline: 1 September
 
 Data Analysis with Python Course - Numpy, Pandas, Data Visualization
 
@@ -66,7 +82,11 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4: Build up the trading program
 
+Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
+
 Duration: 2 month
+
+Deadline: 27 October
 
 Algorithmic Trading Using Python - Full Course
 

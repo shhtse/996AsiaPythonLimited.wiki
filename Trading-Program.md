@@ -1,6 +1,6 @@
 # Stage1: Web scraping
 
-Extract real time stock data of all UK stock from https://www.tradingview.com
+Extract real time stock data of all US stock from https://www.tradingview.com
                                          
 Duration: 2 months
 

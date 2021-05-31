@@ -8,35 +8,35 @@ Deadline: 7 July
 
 ## Step1. Extract web data   
 
-Duration: 2 weeks
+Duration: 1 week
 
-Deadline: 9 June
+Deadline: 8 June
 
 You will need to learn:
-         
-a) HTTP
-
-b) Requests library
+a) Requests library: Get, Post
 
 ## Step2. Sort out Web data  
 
-Duration: 2 weeks
+Duration: 3 weeks
 
 Deadline: 23 June                       
 
 You will need to learn:
 
-a) HTML                                                           
+a) Beautiful Soup       
+ - Little knowledges of HTML tag structure                                                  
 
-b) CSS
-
-c) Selenium
+b) Selenium
 
 Suggested learning resource:
+https://www.youtube.com/watch?v=_LRfuctPLds&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=17
+
+https://www.youtube.com/watch?v=lXwgSweHf5Q&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=18
 
 https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
 
 https://wtf.tw/ref/duckett.pdf
+
 
 ## Step3. Export to different format    
 
@@ -46,12 +46,11 @@ Deadline: 7 July
 
 You will need to learn:
 
-a) Data Frame
-
-b) Pandas
+a) Pandas
 
 Suggested learning resource:
-
+https://www.youtube.com/watch?v=w76oa7YzvkY&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=26
+https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
 https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Analysis-2nd-Edition.pdf
 
 # Stage2: Data management                                
@@ -63,6 +62,7 @@ Deadline: 4 August
 Intro to SQL Querying and managing data | Khan Academy
 
 https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
+https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
 
 R Programming Tutorial - Learn the Basics of Statistical Computing
 

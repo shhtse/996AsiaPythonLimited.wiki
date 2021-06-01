@@ -13,7 +13,14 @@ Duration: 1 week
 Deadline: 8 June
 
 You will need to learn:
+
 a) Requests library: Get, Post
+
+Suggested learning resource:
+
+Rakesh Vidya Chandra Python Requests Essentials  CH 1,2,6
+
+The book has been uploaded to TG group by Sam on 2June 0138am
 
 ## Step2. Sort out Web data  
 
@@ -29,6 +36,7 @@ a) Beautiful Soup
 b) Selenium
 
 Suggested learning resource:
+
 https://www.youtube.com/watch?v=_LRfuctPLds&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=17
 
 https://www.youtube.com/watch?v=lXwgSweHf5Q&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=18

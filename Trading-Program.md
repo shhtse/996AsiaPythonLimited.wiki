@@ -38,11 +38,15 @@ Suggested learning resource:
 
 https://www.youtube.com/watch?v=_LRfuctPLds&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=17
 
-b) Selenium
+b) Selenium (optional)
+
+Suggested learning resource:
 
 https://www.youtube.com/watch?v=lXwgSweHf5Q&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=18
 
-c) HTML
+c) HTML (optional)
+
+Suggested learning resource:
 
 https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
 
@@ -58,9 +62,10 @@ You will need to learn:
 a) Pandas
 
 Suggested learning resource:
+
 https://www.youtube.com/watch?v=w76oa7YzvkY&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=26
+
 https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
-https://www.programmer-books.com/wp-content/uploads/2019/04/Python-for-Data-Analysis-2nd-Edition.pdf
 
 # Stage2: Data management                                
 

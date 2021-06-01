@@ -105,3 +105,5 @@ Deadline: 27 October
 Algorithmic Trading Using Python - Full Course
 
 https://www.youtube.com/watch?v=xfzGZB4HhEE
+
+https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=28

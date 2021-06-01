@@ -38,13 +38,13 @@ Suggested learning resource:
 
 https://www.youtube.com/watch?v=_LRfuctPLds&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=17
 
-b) Selenium (optional)
+b) Selenium
 
 Suggested learning resource:
 
 https://www.youtube.com/watch?v=lXwgSweHf5Q&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=18
 
-c) HTML (optional)
+c) HTML
 
 Suggested learning resource:
 

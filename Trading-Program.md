@@ -31,19 +31,20 @@ Deadline: 23 June
 You will need to learn:
 
 a) Beautiful Soup       
- - Little knowledges of HTML tag structure                                                  
 
-b) Selenium
+ - Little knowledges of HTML tag structure                                                  
 
 Suggested learning resource:
 
 https://www.youtube.com/watch?v=_LRfuctPLds&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=17
 
+b) Selenium
+
 https://www.youtube.com/watch?v=lXwgSweHf5Q&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=18
 
-https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
+c) HTML
 
-https://wtf.tw/ref/duckett.pdf
+https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
 
 
 ## Step3. Export to different format    

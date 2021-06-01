@@ -76,6 +76,7 @@ Deadline: 4 August
 Intro to SQL Querying and managing data | Khan Academy
 
 https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
+
 https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
 
 R Programming Tutorial - Learn the Basics of Statistical Computing
@@ -98,7 +99,7 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
 
-Duration: 2 month
+Duration: 2 months
 
 Deadline: 27 October
 

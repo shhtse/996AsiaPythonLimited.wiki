@@ -20,7 +20,7 @@ Suggested learning resource:
 
 Rakesh Vidya Chandra Python Requests Essentials  CH 1,2,6
 
-The book has been uploaded to TG group by Sam on 2June 0138am
+The book has been uploaded to TG group by Sam on 2June 1353
 
 ## Step2. Sort out Web data  
 

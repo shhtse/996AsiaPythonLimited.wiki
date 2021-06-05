@@ -105,4 +105,6 @@ Algorithmic Trading Using Python - Full Course
 
 https://www.youtube.com/watch?v=xfzGZB4HhEE
 
+Python 初級 - 數據科學：pandas 時間 + 圖表教程|股票|數據分析|Data Science|教學|廣東話
+
 https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=28

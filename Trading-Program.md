@@ -65,9 +65,15 @@ Suggested learning resource:
 
 Python 初級 - 數據科學：3小時 pandas 入門教程 - 第2版|數據分析|Data Science|教學|廣東話
 
-https://www.youtube.com/watch?v=w76oa7YzvkY&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=26
+https://www.youtube.com/watch?v=w76oa7YzvkY&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
 
-https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
+Python 初級 - 數據科學：pandas 時間 + 圖表教程|股票|數據分析|Data Science|教學|廣東話
+
+https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=28
+
+Python 初級 - 數據科學：pandas 類別 + 樣式|Categorical, Style|數據分析|Data Science|教學|廣東話
+
+https://www.youtube.com/watch?v=4ntwbAWnKbg&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=29
 
 # Stage2: Data management                                
 
@@ -106,7 +112,3 @@ Deadline: 27 October
 Algorithmic Trading Using Python - Full Course
 
 https://www.youtube.com/watch?v=xfzGZB4HhEE
-
-Python 初級 - 數據科學：pandas 時間 + 圖表教程|股票|數據分析|Data Science|教學|廣東話
-
-https://www.youtube.com/watch?v=4ntwbAWnKbg&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=29

@@ -24,7 +24,7 @@ The book has been uploaded to TG group by Sam on 2June 1353
 
 ## Step2. Sort out Web data  
 
-Duration: 3 weeks
+Duration: 2 weeks
 
 Deadline: 23 June                       
 

@@ -73,11 +73,9 @@ Duration: 1 month
 
 Deadline: 4 August
 
-Intro to SQL Querying and managing data | Khan Academy
+SQL Tutorial - Full Database Course for Beginners
 
-https://www.khanacademy.org/computing/computer-programming/sql#more-advanced-sql-queries
-
-https://www.youtube.com/watch?v=jrd8shHEVFQ&list=PLb02lEEsdpfazL74WD8D9YAe5qroZzCpA&index=27
+https://www.youtube.com/watch?v=HXV3zeQKqGY
 
 R Programming Tutorial - Learn the Basics of Statistical Computing
 

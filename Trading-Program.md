@@ -97,14 +97,10 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4: Build up the trading program
 
-Deadline: 20 August
+Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
+
+Deadline: 3 October
 
 Algorithmic Trading Using Python - Full Course
 
 https://www.youtube.com/watch?v=xfzGZB4HhEE
-
-# Stage5: Write the programme
-
-Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
-
-Deadline: 3 October

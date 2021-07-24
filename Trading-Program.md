@@ -1,16 +1,12 @@
 # Stage1: Web scraping
 
 Extract real time stock data of all US stock from https://www.tradingview.com
-                                         
-Duration: 2 months
 
-Deadline: 7 July 
+Deadline: 31 July
 
 ## Step1. Extract web data   
 
-Duration: 1 week
-
-Deadline: 8 June
+Deadline: Done (shhtse, kcwu229)
 
 You will need to learn:
 
@@ -18,15 +14,17 @@ a) Requests library: Get, Post
 
 Suggested learning resource:
 
-Rakesh Vidya Chandra Python Requests Essentials  CH 1,2,6
+1.Rakesh Vidya Chandra Python Requests Essentials  CH 1,2,6
 
 The book has been uploaded to TG group by Sam on 2June 1353
 
+2.Python Requests Tutorial: Request Web Pages, Download Images, POST Data, Read JSON, and More
+
+https://www.youtube.com/watch?v=tb8gHvYlCFs&t=2s
+
 ## Step2. Sort out Web data  
 
-Duration: 2 weeks
-
-Deadline: 23 June                       
+Deadline: 28 July
 
 You will need to learn:
 
@@ -55,11 +53,11 @@ https://www.youtube.com/watch?v=pQN-pnXPaVg&t=834s
 
 Duration: 2 weeks
 
-Deadline: 7 July          
+Deadline: 31 July
 
 You will need to learn:
 
-a) Pandas
+Pandas
 
 Suggested learning resource:
 
@@ -77,15 +75,13 @@ https://www.youtube.com/watch?v=4ntwbAWnKbg&list=PLb02lEEsdpfazL74WD8D9YAe5qroZz
 
 # Stage2: Data management                                
 
-Duration: 1 month
+Deadline: 6 August
 
-Deadline: 4 August
-
-SQL Tutorial - Full Database Course for Beginners
+1.SQL Tutorial - Full Database Course for Beginners
 
 https://www.youtube.com/watch?v=HXV3zeQKqGY
 
-R Programming Tutorial - Learn the Basics of Statistical Computing
+2.R Programming Tutorial - Learn the Basics of Statistical Computing
 
 https://www.youtube.com/watch?v=_V8eKsto3Ug
  
@@ -93,9 +89,7 @@ https://www.youtube.com/watch?v=_V8eKsto3Ug
 
 Write a trading strategy base on momentum trading
 
-Duration: 1 month
-
-Deadline: 1 September
+Deadline: 16 August
 
 Data Analysis with Python Course - Numpy, Pandas, Data Visualization
 
@@ -103,12 +97,14 @@ https://www.youtube.com/watch?v=GPVsHOlRBBI
 
 # Stage4: Build up the trading program
 
-Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
-
-Duration: 2 months
-
-Deadline: 27 October
+Deadline: 20 August
 
 Algorithmic Trading Using Python - Full Course
 
 https://www.youtube.com/watch?v=xfzGZB4HhEE
+
+# Stage5: Write the programme
+
+Write and implement the programme to thinkorswim, a paper trade programme by TD ameritrade
+
+Deadline: 3 October

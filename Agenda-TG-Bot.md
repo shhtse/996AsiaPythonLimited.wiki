@@ -1,3 +1,10 @@
-# A TG Bot that send a message to you every morning, telling your agenda today
+## A TG Bot that send a message to you every morning, telling your agenda today
 
-# Stage.1 Write the code in your own IDLE
+## Stage.1 Write the code in your own IDLE
+
+Deadline: 26July 2359(HK time)
+
+
+## Stage.2 Import the code to TG Bot server
+
+## Stage.3 (optional) Import your agenda to a database

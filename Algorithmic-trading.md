@@ -45,3 +45,5 @@ In the second time doing phase 3, we can include more data as new coefficients o
 Phase 4 ：Carry out paper trade
 
 Write the model in python. Apply it on TD ameritrade or Webull.
+
+Deadline: 13Feb
